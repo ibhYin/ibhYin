@@ -1,13 +1,8 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=ibhYin&fontSize=64&fontColor=ffffff&animation=fadeIn&desc=%E5%81%9A%E8%83%BD%E7%9C%9F%E5%AE%9E%E8%B7%91%E8%B5%B7%E6%9D%A5%E7%9A%84%E5%B7%A5%E5%85%B7&descSize=22&descAlignY=68" width="100%" alt="header"/>
 
-**Python 后端开发。** 在意两件事：代码有测试保护，效果有数据支撑。
+**Python 后端开发**，主要用 FastAPI、MySQL、Redis 做后端服务，也写一些 LLM 应用。
 
-- [电商ERP](https://github.com/ibhYin/ecommerce-erp)：101 个测试，`make smoke` 主链路冒烟
-- [askdb](https://github.com/ibhYin/askdb)：496 题基准，57.7% → 65.1%，每组提升有消融数据
-- [GraphRAG](https://github.com/ibhYin/GraphRAG)：53 项离线回归，评测报告随仓库提交
-- [RAG](https://github.com/ibhYin/RAG)：36 题人工标注检索评测，数据与置信区间公开
-
-🛠️ 正在做：[电商ERP](https://github.com/ibhYin/ecommerce-erp)（进销存全链路）
+目前维护着一个电商进销存系统 **[ecommerce-erp](https://github.com/ibhYin/ecommerce-erp)**（采购、库存、销售、售后全链路），另外几个和 LLM 相关的项目在下面。
 
 ---
 
