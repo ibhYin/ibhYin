@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=ibhYin&fontSize=64&fontColor=ffffff&animation=fadeIn&desc=%E5%81%9A%E6%89%8E%E5%AE%9E%E3%80%81%E9%95%BF%E6%9C%9F%E5%8F%AF%E7%94%A8%E7%9A%84%E5%B7%A5%E5%85%B7&descSize=22&descAlignY=68" width="100%" alt="header"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=ibhYin&fontSize=64&fontColor=ffffff&animation=fadeIn" width="100%" alt="header"/>
 
 用 FastAPI、MySQL、Redis 写后端，Vue3、TypeScript 写前端；也写一些 LLM 应用。
 
