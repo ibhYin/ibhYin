@@ -1,8 +1,8 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=ibhYin&fontSize=64&fontColor=ffffff&animation=fadeIn&desc=%E5%81%9A%E6%89%8E%E5%AE%9E%E3%80%81%E9%95%BF%E6%9C%9F%E5%8F%AF%E7%94%A8%E7%9A%84%E5%B7%A5%E5%85%B7&descSize=22&descAlignY=68" width="100%" alt="header"/>
 
-**Python 后端开发**，主要用 FastAPI、MySQL、Redis 做后端服务，也写一些 LLM 应用。
+做完整的 Web 应用：后端 FastAPI、MySQL、Redis，前端 Vue3、TypeScript，从表结构到页面一个人交付；也写 LLM 应用。
 
-目前维护着一个电商进销存系统 **[ecommerce-erp](https://github.com/ibhYin/ecommerce-erp)**（采购、库存、销售、售后全链路），另外几个和 LLM 相关的项目在下面。
+目前维护一个电商进销存系统 **[ecommerce-erp](https://github.com/ibhYin/ecommerce-erp)**（采购、库存、销售、售后全链路，前后端都在这一个仓库里），另外几个 LLM 相关的项目在下面。
 
 ---
 
