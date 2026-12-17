@@ -1,8 +1,10 @@
-# 你好，我是 ibhYin 👋
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=ibhYin&fontSize=64&fontColor=ffffff&animation=fadeIn&desc=%E5%81%9A%E8%83%BD%E7%9C%9F%E5%AE%9E%E8%B7%91%E8%B5%B7%E6%9D%A5%E7%9A%84%E5%B7%A5%E5%85%B7&descSize=22&descAlignY=68" width="100%" alt="header"/>
 
-Python 后端开发，做**能真实跑起来、被测试保护着**的工具，而不是 demo 集合。
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=2EA043&center=true&vCenter=true&width=640&lines=%E5%86%99%E6%B5%8B%E8%AF%95%E4%BF%9D%E6%8A%A4%E7%9D%80%E7%9A%84%E4%BB%A3%E7%A0%81;%E7%94%A8%E8%AF%84%E6%B5%8B%E6%95%B0%E6%8D%AE%E8%AF%B4%E8%AF%9D;%E4%B8%8D%E5%81%9A%E5%8F%AA%E8%83%BD%E7%9C%8B%E7%9A%84%20demo" alt="typing"/>
 
- Currently：电商 ERP（进销存全链路）· LLM Agent · RAG · NL2SQL
+**Python 后端开发**，做**能真实跑起来、被测试保护着**的工具，而不是 demo 集合。
+
+🛠️ 正在做 **[电商ERP](https://github.com/ibhYin/ecommerce-erp)**（进销存全链路） · 🤖 Agent · 📚 RAG · 🗄️ NL2SQL
 
 ---
 
