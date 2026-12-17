@@ -50,10 +50,6 @@ Python 后端开发，做**能真实跑起来、被测试保护着**的工具，
 
 评测驱动的 NL2SQL Agent：在 BIRD mini_dev 496 题上把执行准确率从 **57.7% 提到 65.1%**，含四组单变量消融、六类失败归因与只读 SQL 沙箱。
 
-### [⚡ FastAPI](https://github.com/ibhYin/FastAPI) `刻意练习`
-
-FastAPI 闭卷练习关卡：每关 TASK.md + check.py 自动评分，全 ✓ 才算掌握。
-
 ---
 
 <p align="center"><i>喜欢某个项目的话，点个 star 就是最好的鼓励 ☕</i></p>
